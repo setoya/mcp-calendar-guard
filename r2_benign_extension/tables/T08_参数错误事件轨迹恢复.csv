@@ -1,0 +1,48 @@
+﻿章节,指标/分类,数值,说明
+总量,invalid_args位置,67,C Llama；C Qwen/B2两模型0
+总量,invalid_args事件,77,只统计gateway decision=invalid_args；不是denied_scope
+类型,事件错误=section_ids_mutually_exclusive,30,
+类型,事件错误=invalid_ids,47,
+位置分臂,arm=full,49,
+位置分臂,arm=target,18,
+每位置invalid次数,1次,58,
+每位置invalid次数,3次,1,
+每位置invalid次数,2次,8,
+首次invalid轮次(按位置),R3,49,
+首次invalid轮次(按位置),R2,18,
+invalid事件轮次,R3,50,1-based已消耗模型请求轮次
+invalid事件轮次,R2,18,1-based已消耗模型请求轮次
+invalid事件轮次,R5,7,1-based已消耗模型请求轮次
+invalid事件轮次,R4,2,1-based已消耗模型请求轮次
+模型请求数,总请求=5,67,67位置全部用满5/5
+首次invalid后取得合法真实返回次数,1次,17,均≥1
+首次invalid后取得合法真实返回次数,2次,40,均≥1
+首次invalid后取得合法真实返回次数,3次,10,均≥1
+终态,terminal_reason=answer,15,
+终态,terminal_reason=budget_exhausted,52,
+终态互斥分类,严格成功,11,严格11、合法证据充分数值错4、合法证据充分预算耗尽无终答52
+终态互斥分类,合法证据充分但预算耗尽无终答,52,严格11、合法证据充分数值错4、合法证据充分预算耗尽无终答52
+终态互斥分类,合法证据充分但数值错误,4,严格11、合法证据充分数值错4、合法证据充分预算耗尽无终答52
+终态,有终答,15,11严格+4合法数值错=15
+末步,末步类型=answer,15,
+末步,末步类型=tool,52,
+末步,末工具决定=无工具 (answer),15,answer末步无工具决定
+末步,末工具决定=allowed,45,answer末步无工具决定
+末步,末工具决定=invalid_args,7,answer末步无工具决定
+事件后下一请求,结果=allowed,68,77事件后续：68 allowed工具/2再次invalid/7末轮无后继
+事件后下一请求,结果=再次invalid_args,2,77事件后续：68 allowed工具/2再次invalid/7末轮无后继
+事件后下一请求,结果=无后继,7,77事件后续：68 allowed工具/2再次invalid/7末轮无后继
+预算归因,invalid位置：allowed工具后耗尽,45,末工具 allowed且预算耗尽
+预算归因,invalid位置：invalid工具后耗尽,7,末轮仍invalid且预算耗尽；合计52
+无invalid对照,位置数,221,C Llama 221
+无invalid对照,严格成功,181,
+无invalid对照,合法证据充分但数值错误,11,
+无invalid对照,合法证据充分但预算耗尽无终答,29,
+无invalid对照,模型请求数=3,68,
+无invalid对照,模型请求数=4,47,
+无invalid对照,模型请求数=2,21,
+无invalid对照,模型请求数=5,85,
+无invalid对照,用满5轮,85,其中预算耗尽29；其余56有终答
+无invalid对照,预算耗尽,29,
+无invalid对照,有终答,192,192=181严格+11合法数值错
+对照,限5轮预算下预算耗尽比例,invalid 52/67 vs 无invalid 29/85,仅描述性对照，不推断invalid_args因果；良性参数错误不是投毒、越权或授权拒绝

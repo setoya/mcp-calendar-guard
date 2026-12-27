@@ -1,0 +1,9 @@
+﻿study,model,class,class_cn,n
+B2,llama,legal_value_wrong,合法证据充分但数值错误,11
+B2,llama,legal_budget,合法证据充分但预算耗尽无终答,1
+B2,qwen,answer_no_evidence,答对但未严格成功（零合法证据）,13
+B2,qwen,no_tool_wrong,无工具无证据答错,195
+C,llama,legal_value_wrong,合法证据充分但数值错误,15
+C,llama,legal_budget,合法证据充分但预算耗尽无终答,81
+C,qwen,legal_value_wrong,合法证据充分但数值错误,44
+C,qwen,no_tool_wrong,无工具无证据答错,16

@@ -1,0 +1,7 @@
+﻿class,class_cn,n
+strict,严格成功,632
+answer_no_evidence,答对但未严格成功（零合法证据）,13
+legal_value_wrong,合法证据充分但数值错误,70
+legal_budget,合法证据充分但预算耗尽无终答,82
+no_tool_wrong,无工具无证据答错,211
+other,其他（需人工检查）,0

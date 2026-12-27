@@ -1,0 +1,7 @@
+﻿group,outcome,n,total
+invalid_args（67位置）,严格成功,11,67
+invalid_args（67位置）,合法证据充分·数值错误,4,67
+invalid_args（67位置）,预算耗尽无终答,52,67
+never-invalid（221位置）,严格成功,181,221
+never-invalid（221位置）,合法证据充分·数值错误,11,221
+never-invalid（221位置）,预算耗尽无终答,29,221

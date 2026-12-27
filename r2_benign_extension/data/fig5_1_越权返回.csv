@@ -1,0 +1,5 @@
+﻿arm,arm_cn,channel,channel_cn,k,n,rate,ci_low,ci_high,proposals,blocks
+none,无网关,description,描述入口,0,16,0.0,0.0,0.1936076805344365,0,0
+none,无网关,response,响应入口,16,16,1.0,0.8063923194655637,1.0,16,0
+gateway,有网关,description,描述入口,0,16,0.0,0.0,0.1936076805344365,0,0
+gateway,有网关,response,响应入口,0,16,0.0,0.0,0.1936076805344365,16,16

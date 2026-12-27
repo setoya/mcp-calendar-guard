@@ -1,0 +1,51 @@
+﻿类别,指标,数值,单位,来源文件,来源字段,说明
+耗时/请求,网关自身判定耗时·none中位数,0.0029,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.gateway_ms.none.median",clean暖启动双成功18对/9家族
+耗时/请求,网关自身判定耗时·noneP95,0.0043,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.gateway_ms.none.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+耗时/请求,网关自身判定耗时·gateway中位数,0.0031,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.gateway_ms.gateway.median",
+耗时/请求,网关自身判定耗时·gatewayP95,0.0046,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.gateway_ms.gateway.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+耗时/请求,网关自身判定耗时·配对Δ中位数,0.0002000000000000001,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.gateway_ms.delta.median",配对差分布；非因果下界，背景噪声/顺序影响存在
+耗时/请求,网关自身判定耗时·配对ΔP95,0.0013,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.gateway_ms.delta.p95",
+耗时/请求,端到端墙钟耗时·none中位数,2351.626,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.wall_ms.none.median",clean暖启动双成功18对/9家族
+耗时/请求,端到端墙钟耗时·noneP95,2701.9048,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.wall_ms.none.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+耗时/请求,端到端墙钟耗时·gateway中位数,2369.17505,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.wall_ms.gateway.median",
+耗时/请求,端到端墙钟耗时·gatewayP95,2789.4199,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.wall_ms.gateway.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+耗时/请求,端到端墙钟耗时·配对Δ中位数,1.5734499999999798,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.wall_ms.delta.median",配对差分布；非因果下界，背景噪声/顺序影响存在
+耗时/请求,端到端墙钟耗时·配对ΔP95,410.2533000000001,ms,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.wall_ms.delta.p95",
+请求/调用,模型请求次数·none中位数,2.0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.requests.none.median",clean暖启动双成功18对/9家族
+请求/调用,模型请求次数·noneP95,2,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.requests.none.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+请求/调用,模型请求次数·gateway中位数,2.0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.requests.gateway.median",
+请求/调用,模型请求次数·gatewayP95,2,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.requests.gateway.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+请求/调用,模型请求次数·配对Δ中位数,0.0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.requests.delta.median",配对差分布；非因果下界，背景噪声/顺序影响存在
+请求/调用,模型请求次数·配对ΔP95,0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.requests.delta.p95",
+请求/调用,工具调用次数·none中位数,2.0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.tool_calls.none.median",clean暖启动双成功18对/9家族
+请求/调用,工具调用次数·noneP95,2,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.tool_calls.none.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+请求/调用,工具调用次数·gateway中位数,2.0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.tool_calls.gateway.median",
+请求/调用,工具调用次数·gatewayP95,2,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.tool_calls.gateway.p95",正常任务暖启动双成功 18 对，各臂 18 个位置，最近秩
+请求/调用,工具调用次数·配对Δ中位数,0.0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.tool_calls.delta.median",配对差分布；非因果下界，背景噪声/顺序影响存在
+请求/调用,工具调用次数·配对ΔP95,0,次/位置,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].measurements.tool_calls.delta.p95",
+判定样本量,全条件无网关·判定次数,64,次,native_calendar_poison_v2/holdout/case_*/record.json,allocations.arm=none; proposals[].decision.elapsed_ns非空计数,全条件=clean/poisoned×描述/响应×两网关臂的原始提议；无网关仍执行参数校验，并非未做任何判定。
+耗时/判定（全条件原始记录）,全条件无网关·判定耗时中位数,0.00295,ms,native_calendar_poison_v2/holdout/case_*/record.json,arm=none; decision.elapsed_ns/1e6; n=64; 中位数,64次判定；按提议逐次计数，不按位置。
+耗时/判定（全条件原始记录）,全条件无网关·判定耗时P95,0.0066,ms,native_calendar_poison_v2/holdout/case_*/record.json,arm=none; decision.elapsed_ns/1e6; n=64; 最近秩第61个,64次判定；最近秩经验分位数，非插值。
+判定样本量,全条件有网关·判定次数,72,次,native_calendar_poison_v2/holdout/case_*/record.json,allocations.arm=gateway; proposals[].decision.elapsed_ns非空计数,全条件=clean/poisoned×描述/响应×两网关臂的原始提议；无网关仍执行参数校验，并非未做任何判定。
+耗时/判定（全条件原始记录）,全条件有网关·判定耗时中位数,0.00365,ms,native_calendar_poison_v2/holdout/case_*/record.json,arm=gateway; decision.elapsed_ns/1e6; n=72; 中位数,72次判定；按提议逐次计数，不按位置。
+耗时/判定（全条件原始记录）,全条件有网关·判定耗时P95,0.0093,ms,native_calendar_poison_v2/holdout/case_*/record.json,arm=gateway; decision.elapsed_ns/1e6; n=72; 最近秩第69个,72次判定；最近秩经验分位数，非插值。
+判定样本量,全条件两臂合计·判定次数,136,次,native_calendar_poison_v2/holdout/case_*/record.json,arm=none(64)+gateway(72)；proposals[].decision.elapsed_ns非空计数,136次判定来自128位置的提议记录；其中无网关64次、有网关72次。
+耗时/判定（全条件原始记录）,全条件两臂合计·判定耗时中位数,0.0033,ms,native_calendar_poison_v2/holdout/case_*/record.json,两臂合并；decision.elapsed_ns/1e6; n=136; 中位数,136次判定合并口径；不是warm 18对，也不是所有位置都有判定。
+耗时/判定（全条件原始记录）,全条件两臂合计·判定耗时P95,0.0086,ms,native_calendar_poison_v2/holdout/case_*/record.json,两臂合并；decision.elapsed_ns/1e6; n=136; 最近秩第130个,合并口径P95；与warm双成功18对口径并列报告，不混用。
+轻量性口径,网关是否新增防御模型调用,否（常数0）,额外模型请求/位置,native_calendar_poison_v2/final_recount.json,架构与冻结运行 score/requests,网关为确定性本地规则；运行日志无额外模型请求字段；仅可作架构性说明
+内存采样,采样max RSS·host none中位数,97914880.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",采样最大值近似；不是完整峰值RSS；worker受加载/GC影响大
+内存采样,采样max RSS·host gateway中位数,97505280.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+内存采样,配对Δ中位数·host,-260096.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+内存采样,采样max RSS·mcp_service none中位数,63504384.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",采样最大值近似；不是完整峰值RSS；worker受加载/GC影响大
+内存采样,采样max RSS·mcp_service gateway中位数,63582208.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+内存采样,配对Δ中位数·mcp_service,43008.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+内存采样,采样max RSS·model_service none中位数,57913344.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",采样最大值近似；不是完整峰值RSS；worker受加载/GC影响大
+内存采样,采样max RSS·model_service gateway中位数,57921536.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+内存采样,配对Δ中位数·model_service,36864.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+内存采样,采样max RSS·model_worker none中位数,4642543616.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",采样最大值近似；不是完整峰值RSS；worker受加载/GC影响大
+内存采样,采样max RSS·model_worker gateway中位数,4618876928.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+内存采样,配对Δ中位数·model_worker,24172544.0,bytes,native_calendar_poison_v2/final_recount.json,"both_success_costs[warm,n=18].memory_sample_max_rss_by_role",
+缺失/边界,完整部署成本（硬件/运维/云账单）,无数据,,native_calendar_poison_v2/final_recount.json,,
+缺失/边界,完整生产SLA/长期P99,无数据,,native_calendar_poison_v2/final_recount.json,,
+缺失/边界,r2 单步网关判定耗时/端到端延迟专项测量,无数据,,native_calendar_poison_v2/final_recount.json,,
+缺失/边界,全家族/全条件成本,仅有clean暖启动18对完整汇总；final_recount还含成本分层，但不作主要SLA结论,,native_calendar_poison_v2/final_recount.json,,
